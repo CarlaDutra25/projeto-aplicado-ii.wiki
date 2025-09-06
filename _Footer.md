@@ -1,5 +1,3 @@
-# ## ### Análise Exploratória de Dados: Estresse Estudantil
-
 ## 1. Premissas do Projeto
 O projeto será focado na análise do estresse estudantil, utilizando um conjunto de dados públicos. O estudo pode ser aplicado em instituições de ensino ou em grupos de pesquisa dedicados à saúde mental e bem-estar acadêmico. A área de atuação do projeto é a saúde mental e o bem-estar em ambiente acadêmico, com o objetivo de investigar os fatores que contribuem para o estresse entre universitários por meio da análise de dados.
 
